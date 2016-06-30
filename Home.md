@@ -13,6 +13,7 @@ scheduled time.
 * All jobs run asynchronously
 * Where applicable all times are related to UTC instead of local time
 * Minimal dependencies.
+* .NET Core support
 
 Future iterations will include:
 * Built in schedule types for 90% of all scheduling needs
