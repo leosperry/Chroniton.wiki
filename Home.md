@@ -12,6 +12,7 @@ Requirements for the solution include:
 scheduled time.
 * All jobs run asynchronously
 * Where applicable all times are related to UTC instead of local time
+* Minimal dependencies.
 
 Future iterations will include:
 * Built in schedule types for 90% of all scheduling needs
