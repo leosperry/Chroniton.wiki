@@ -8,10 +8,12 @@ Requirements for the solution include:
 * A job can be assigned to multiple schedules
 * A schedule can run multiple jobs
 * Initialization should be compatible with IOC in the consuming application
-* Consuming code should be able to define behavior of rescheduling long running jobs defined as running past the next scheduled time.
+* Consuming code should be able to define behavior of rescheduling long running jobs defined as running past the next
+scheduled time.
+* All jobs will run asynchronously
 
 Future iterations will include:
 * Built in schedule types for 90% of all scheduling needs
 * Serialization to manage scheduled jobs between times when the application is not running.
 
-See Tutorial for examples.
+See [Tutorial](https://github.com/leosperry/Chroniton/wiki/Tutorial) for examples.
