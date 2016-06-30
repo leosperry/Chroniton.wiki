@@ -36,7 +36,7 @@ The singularity does all the work of managing how jobs and schedules interact. I
     singularity.ScheduleJob(schedule, job, runNow); 
 
     var startTime = DateTime.UtcNow;
-    singularity.ScheduleParameterizedJob(schedule, job, "Hello World", startTime);
+    singularity.ScheduleParameterizedJob(schedule, parameterizdeJob, "Hello World", startTime);
 ```
 In the above code if `runNow` were set to false, the schedule would be called to get the first run. There are also overloads to make the first run happen at a specified time. `ScheduleJob()` returns an IScheduledJob which can be used to cancel the job if needed.
 
