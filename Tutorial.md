@@ -1,6 +1,6 @@
 Working with Croniton is easy.
 
-To run a single job on a schedule, follow these steps:
+Simply use the singularity to schedule a job and start the singularity.
 
 ###Get the singularity
 
