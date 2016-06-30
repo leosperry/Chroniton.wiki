@@ -10,7 +10,7 @@ Requirements for the solution include:
 * Initialization should be compatible with IOC in the consuming application
 * Consuming code should be able to define behavior of rescheduling long running jobs defined as running past the next
 scheduled time.
-* All jobs will run asynchronously
+* All jobs run asynchronously
 
 Future iterations will include:
 * Built in schedule types for 90% of all scheduling needs
