@@ -1,4 +1,4 @@
-Working with Croniton is easy.
+Working with Chroniton is easy.
 
 Simply use the singularity to schedule a job and start the singularity.
 
