@@ -16,7 +16,7 @@ scheduled time.
 * .NET Core support
 
 Future iterations will include:
-* Built in schedule types for 90% of all scheduling needs
 * Serialization to manage scheduled jobs between times when the application is not running.
+* Distributed Execution
 
 See [Tutorial](https://github.com/leosperry/Chroniton/wiki/Tutorial) for examples.
