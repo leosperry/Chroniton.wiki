@@ -14,13 +14,13 @@ or
     ISingularity singularity = factory.GetSingularity();
 ```
 ###Construct an `IJob`
-The library has a `SimpleJob` and `SimpleParameterizedJob` built for you which take `Func<DateTime, Task>` in their constructors. You can also create your own class which derives from `IJob`.
+The library has a `SimpleJob` and `SimpleParameterizedJob` built for you which take `Action<DateTime>` in their constructors. You can also create your own `IJob` implementation.
 
 ```C#
-    var job = new SimpleJob(scheduledTime => Console.WriteLine(Task.Run(() => "Hello World")));
+    var job = new SimpleJob(scheduledTime => Console.WriteLine("Hello World"));
 
-    var parameterizdeJob = new SimpleParameterizedJob<string>(
-        (parameter, scheduledTime) => Task.Run(() => Console.WriteLine(parameter)));
+    var parameterizdeJob = new SimpleParameterizedJob<string>((parameter, scheduledTime) => 
+        Console.WriteLine(parameter));
 ```
 
 ###Construct an `ISchedule`
@@ -30,7 +30,7 @@ You can use one of the built in schedules or create your own `ISchedule`. The `C
     var schedule = new ConstantSchedule();
 ```
 ### Schedule the Job
-The singularity does all the work of managing how jobs and schedules interact. It has several overloads for scheduling jobs.
+The `Singularity` does all the work of managing how jobs and schedules interact. It has several overloads for scheduling jobs.
 ```C#
     bool runNow = true;
     singularity.ScheduleJob(schedule, job, runNow); 
